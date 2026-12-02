@@ -1,12 +1,15 @@
 name: Adcash
 category: advertising
+tags: cross-site
 website_url: http://www.adcash.com
 organization: adcash
 
 --- domains
 adcash.com
+acscdn.com
 --- domains
 
 --- filters
 ||adcash.com^$3p
+||acscdn.com^$3p
 --- filters
